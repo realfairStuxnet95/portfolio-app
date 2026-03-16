@@ -1,0 +1,86 @@
+export const blogPosts = [
+  {
+    id: 1,
+    featured: true,
+    title: 'Building Scalable Fintech APIs That Process Billions — Lessons from Production',
+    excerpt:
+      'After processing over 1 billion RWF in loan transactions, I share the architectural decisions, database optimisation patterns, and reliability strategies that kept IwacuLMS running at scale under heavy load.',
+    category: 'Architecture',
+    date: 'Jan 14, 2025',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80',
+    imageAlt: 'Scalable Fintech APIs',
+  },
+  {
+    id: 2,
+    featured: false,
+    title: "Docker + Kubernetes in Production: A Practical Rwandan Dev's Guide",
+    excerpt:
+      "Containerising government and fintech apps presents unique bandwidth and cost challenges. Here's how I tackled them with Docker Compose and lightweight K8s clusters.",
+    category: 'DevOps',
+    date: 'Dec 3, 2024',
+    readTime: '6 min',
+    image: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80',
+    imageAlt: 'Docker Kubernetes',
+  },
+  {
+    id: 3,
+    featured: false,
+    title: 'Integrating Fingerprint Biometrics into .NET Enterprise Applications',
+    excerpt:
+      'A step-by-step walkthrough of the SDK integration, error handling, and offline-first strategies we used for the RBC national survey biometric system.',
+    category: 'Security',
+    date: 'Oct 18, 2024',
+    readTime: '5 min',
+    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80',
+    imageAlt: 'Biometric Auth',
+  },
+  {
+    id: 4,
+    featured: false,
+    title: "Shipping a 50K-User Sports App to the App Store: What Nobody Warns You About",
+    excerpt:
+      'From Apple review rejections to push notification edge cases — real-world lessons from building and launching the APR FC mobile app for Rwandan fans.',
+    category: 'Mobile',
+    date: 'Aug 29, 2024',
+    readTime: '7 min',
+    image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80',
+    imageAlt: 'Mobile App Dev',
+  },
+  {
+    id: 5,
+    featured: false,
+    title: 'Vue.js Performance Optimisation for Data-Heavy Financial Dashboards',
+    excerpt:
+      'Virtual scrolling, lazy loading, and Pinia state management tricks we used to keep loan dashboards silky smooth even with thousands of live records on screen.',
+    category: 'Frontend',
+    date: 'Jul 11, 2024',
+    readTime: '5 min',
+    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80',
+    imageAlt: 'Vue.js Performance',
+  },
+  {
+    id: 6,
+    featured: false,
+    title: "Cutting AWS Costs by 40% Without Touching Performance: My Honest Breakdown",
+    excerpt:
+      'Right-sizing EC2, moving to Graviton, leveraging Spot for batch jobs, and S3 Intelligent-Tiering — the exact steps I took for a fintech client in Kigali.',
+    category: 'Cloud',
+    date: 'May 22, 2024',
+    readTime: '6 min',
+    image: 'https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&q=80',
+    imageAlt: 'AWS Cost Saving',
+  },
+  {
+    id: 7,
+    featured: false,
+    title: "Leading a Team of 8 Developers at a Bank: What I Wish I Knew Sooner",
+    excerpt:
+      'Technical leadership goes far beyond code reviews. Reflections on onboarding, knowledge transfer, and managing deadlines inside a regulated banking environment.',
+    category: 'Leadership',
+    date: 'Mar 5, 2024',
+    readTime: '4 min',
+    image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80',
+    imageAlt: 'Engineering Leadership',
+  },
+]
