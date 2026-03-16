@@ -18,7 +18,7 @@
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
             <a
-                href="mailto:samuelmanikiza@gmail.com"
+                href="mailto:manikizasugirasamuel@gmail.com"
                 class="hidden md:inline-flex btn-primary"
                 style="padding: 9px 22px; font-size: 0.8rem"
                 >Hire Me</a
@@ -73,7 +73,7 @@
                 <a href="#blog" class="nav-link" onclick="closeMenu()">Blog</a>
                 <a href="#contact" class="nav-link" onclick="closeMenu()">Contact</a>
                 <a
-                    href="mailto:samuelmanikiza@gmail.com"
+                    href="mailto:manikizasugirasamuel@gmail.com"
                     class="btn-primary"
                     style="margin-top: 16px; width: 100%; justify-content: center; font-size: 0.88rem"
                     >Hire Me</a

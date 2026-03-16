@@ -82,7 +82,7 @@ async function handleSubmit() {
 }
 
 const contactInfo = [
-  { label: 'EMAIL',    iconType: 'emoji', icon: '📧', href: 'mailto:samuelmanikiza@gmail.com', value: 'samuelmanikiza@gmail.com', accent: false },
+  { label: 'EMAIL',    iconType: 'emoji', icon: '📧', href: 'mailto:manikizasugirasamuel@gmail.com', value: 'manikizasugirasamuel@gmail.com', accent: false },
   { label: 'PHONE',    iconType: 'emoji', icon: '📱', href: 'tel:+250785426359',              value: '+250 785 426 359',          accent: false },
   { label: 'LOCATION', iconType: 'emoji', icon: '📍', href: null,                              value: 'Kigali, Rwanda',            accent: false },
   { label: 'LINKEDIN', iconType: 'emoji', icon: '💼', href: 'https://www.linkedin.com/in/sugira-m-s-502734b3/', external: true, value: 'sugira-m-s-502734b3', accent: true },

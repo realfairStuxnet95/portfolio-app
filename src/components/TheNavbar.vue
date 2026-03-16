@@ -10,7 +10,7 @@
           {{ link.label }}
         </a>
       </div>
-      <a href="mailto:samuelmanikiza@gmail.com" class="btn-primary hidden md:inline-flex" style="padding:9px 22px;font-size:0.8rem;">
+      <a href="mailto:manikizasugirasamuel@gmail.com" class="btn-primary hidden md:inline-flex" style="padding:9px 22px;font-size:0.8rem;">
         Hire Me
       </a>
 
@@ -39,7 +39,7 @@
             {{ link.label }}
           </a>
           <a
-            href="mailto:samuelmanikiza@gmail.com"
+            href="mailto:manikizasugirasamuel@gmail.com"
             class="btn-primary"
             style="margin-top:16px;width:100%;justify-content:center;font-size:0.88rem;"
             @click="closeMenu"
